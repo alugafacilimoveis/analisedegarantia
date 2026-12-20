@@ -91,7 +91,7 @@ footer{text-align:center;color:var(--muted);line-height:1.6;margin-top:26px;font
 <footer><strong>Aluga Fácil Imóveis, Locação e vendas</strong><br><strong class="creci">CRECI PJ 5363</strong><br>Juiz de Fora/MG · (32) 3212-8979</footer>
 </main>
 <script>
-fetch('../').then(function(r){return r.text()}).then(function(html){var doc=new DOMParser().parseFromString(html,'text/html');var img=doc.querySelector('img[alt*="Aluga"]');if(img&&img.getAttribute('src'))document.getElementById('logo').src=img.getAttribute('src')}).catch(function(){});
+fetch('compra.html').then(function(r){return r.text()}).then(function(html){var doc=new DOMParser().parseFromString(html,'text/html');var img=doc.querySelector('img[alt*="Aluga"]');if(img&&img.getAttribute('src'))document.getElementById('logo').src=img.getAttribute('src')}).catch(function(){});
 (function(){
 var campos=[['imovel','entry.1060493107',1],['nome','entry.749061359',1],['profissao','entry.1428571205',1],['cpf','entry.1665305274',1],['endereco','entry.404367444',1],['renda','entry.1171947929',1],['nome2','entry.1083740269',0],['profissao2','entry.1000394133',0],['cpf2','entry.2068049425',0],['endereco2','entry.891784463',0],['renda2','entry.674008985',0]];
 var fiadorBox=document.getElementById('fiador-campos');var esposaBox=document.getElementById('esposa-campos');document.querySelectorAll('input[name=fiador-casado]').forEach(function(r){r.addEventListener('change',function(){esposaBox.hidden=document.querySelector('input[name=fiador-casado]:checked').value!=='sim'})});
